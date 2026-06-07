@@ -7,6 +7,7 @@ The Netflix dataset contains information about movies and TV shows available on 
 ## 2. Cleaning Challenges Encountered
 
 During the data cleaning process, several issues were identified:
+
 •	Missing values were found in columns such as director, cast, country, rating, and date_added.
 •	Some records contained blank values that needed to be handled.
 •	Duplicate records were checked and removed where necessary.
@@ -25,15 +26,15 @@ The exploratory data analysis revealed several important patterns:
 
 ## 4. Top Insights
 
-# Insight 1
+### Insight 1
 Movies represent the majority of Netflix content, indicating a stronger focus on films compared to television series.
-# Insight 2
+### Insight 2
 Netflix expanded its content library aggressively between 2015 and 2020, resulting in a large increase in content additions.
-# Insight 3
+### Insight 3
 The United States is the leading content-producing country in the dataset, contributing more titles than any other country.
-# Insight 4
+### Insight 4
 TV-MA is the most common rating, suggesting that a substantial portion of Netflix content targets mature audiences.
-# Insight 5
+### Insight 5
 International Movies and Drama categories are highly represented, demonstrating Netflix's emphasis on global and diverse content.
 
 ## 5. Conclusion
