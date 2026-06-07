@@ -8,21 +8,21 @@ The Netflix dataset contains information about movies and TV shows available on 
 
 During the data cleaning process, several issues were identified:
 
-•	Missing values were found in columns such as director, cast, country, rating, and date_added.
-•	Some records contained blank values that needed to be handled.
-•	Duplicate records were checked and removed where necessary.
-•	Date formats were standardized using datetime format.
-•	Text fields were standardized to improve consistency.
-•	Data types were verified to ensure accurate analysis.
+-	Missing values were found in columns such as director, cast, country, rating, and date_added.
+-	Some records contained blank values that needed to be handled.
+-	Duplicate records were checked and removed where necessary.
+-	Date formats were standardized using datetime format.
+-	Text fields were standardized to improve consistency.
+-	Data types were verified to ensure accurate analysis.
 
 ## 3. Key EDA Findings
 
 The exploratory data analysis revealed several important patterns:
-•	Movies significantly outnumber TV Shows in the Netflix catalog.
-•	Content additions increased rapidly after 2015.
-•	The United States contributes the largest number of titles.
-•	TV-MA is the most common content rating.
-•	Drama and International content categories are among the most popular genres.
+-	Movies significantly outnumber TV Shows in the Netflix catalog.
+-	Content additions increased rapidly after 2015.
+-	The United States contributes the largest number of titles.
+-	TV-MA is the most common content rating.
+-	Drama and International content categories are among the most popular genres.
 
 ## 4. Top Insights
 
