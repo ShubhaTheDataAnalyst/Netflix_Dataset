@@ -39,3 +39,6 @@ International Movies and Drama categories are highly represented, demonstrating 
 
 ## 5. Conclusion
 The analysis shows that Netflix maintains a large and diverse content library with a strong emphasis on movies, mature-audience content, and international productions. Data cleaning improved data quality and enabled accurate exploratory analysis and visualization.
+
+## Author
+By Shubhangi Satav
